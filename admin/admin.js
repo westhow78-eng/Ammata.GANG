@@ -107,7 +107,7 @@
   /* ---------- ข้อมูลเริ่มต้น ---------- */
   var DEF = {
     site: {
-      name: 'Ammata.GANG', tagline: 'MEMBER LASTNAME ALL AMMATA', topRight: 'V.2026.1',
+      name: 'Ammata.GANG', tagline: 'MEMBER LASTNAME ALL AMMATA', topRight: '2',
       enterTitle: 'MEMBER ENTER', enterSub: 'CLICK CHECK MEMBER', searchPlaceholder: 'SEARCH MEMBER',
       footer: 'Website Ammata.GANG', splash: true, snow: 'medium', bannerDim: 55, videoOnMobile: true, url: ''
     },
