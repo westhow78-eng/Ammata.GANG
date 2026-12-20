@@ -1062,10 +1062,10 @@
     [repoIn, tokIn, pwIn].forEach(function (i) { i.addEventListener('keydown', function (e) { if (e.key === 'Enter') onGo(); }); });
     gateCard([
       field('GitHub repo ของเว็บนี้', repoIn),
-      field('Token ของ GitHub', tokIn, 'ใช้ Fine-grained token ที่ให้สิทธิ์ Contents: Read and write เฉพาะ repo นี้'),
-      field('รหัสผ่านล็อกเครื่องนี้ (ไม่บังคับ)', pwIn, 'ใช้เข้ารหัส Token ในเครื่อง ต้องกรอกทุกครั้งที่เปิดหลังบ้าน'),
+      field('Token ของ GitHub', tokIn, ''),
+      field('รหัสผ่านล็อกเครื่องนี้ (ไม่บังคับ)', pwIn, ''),
       box, go,
-      h('button', { class: 'lnk', type: 'button', onclick: function () { enterApp(true); } }, 'ดูหลังบ้านแบบตัวอย่างก่อน (บันทึกจริงไม่ได้)'),
+      h('button', { class: 'lnk', type: 'button', onclick: function () { enterApp(true); } }, 'ดูหลังบ้านตัวอย่างนะจ๊ะ (แก้แล้วไม่ขึ้นหน้าเว็ป)'),
       h('details', { class: 'how' }, h('summary', null, 'วิธีสร้าง Token (ทำครั้งเดียว)'),
         h('ol', null,
           h('li', null, 'เข้า GitHub แล้วไปที่ Settings > Developer settings > Personal access tokens > Fine-grained tokens'),
