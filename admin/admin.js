@@ -1066,13 +1066,13 @@
       field('รหัสผ่านล็อกเครื่องนี้ ', pwIn, ''),
       box, go,
       h('button', { class: 'lnk', type: 'button', onclick: function () { enterApp(true); } }, 'ดูหลังบ้านตัวอย่างนะจ๊ะ (แก้แล้วไม่ขึ้นหน้าเว็ป)'),
-      h('details', { class: 'how' }, h('summary', null, ''),
+      h('details', { class: 'how' }, h('summary', null, 'กดดูดิ'),
         h('ol', null,
-          h('li', null, ''),
-          h('li', null, ''),
-          h('li', null, ''),
-          h('li', null, ''),
-          h('li', null, '')))
+          h('li', null, 'ควยๆๆๆ'),
+          h('li', null, 'กดทำไมวะไอสาสสส'),
+          h('li', null, 'อิอิ'),
+          h('li', null, 'เหงา'),
+          h('li', null, 'ไม่รู้จะเขียนอะไร')))
     ]);
   }
   function showUnlock(rec) {
