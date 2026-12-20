@@ -1038,9 +1038,9 @@
   function showErr(box, t) { box.textContent = t; box.hidden = !t; }
 
   function showConnect() {
-    var repoIn = h('input', { type: 'text', placeholder: 'ชื่อบัญชี/ชื่อrepo เช่น myname/ammata-gang', value: guessRepo(), autocomplete: 'off', spellcheck: 'false' });
-    var tokIn = h('input', { type: 'password', placeholder: 'github_pat_...', autocomplete: 'off', spellcheck: 'false' });
-    var pwIn = h('input', { type: 'password', placeholder: 'ตั้งรหัสผ่านล็อกเครื่องนี้ (แนะนำ)', autocomplete: 'new-password' });
+    var repoIn = h('input', { type: 'text', placeholder: 'ชื่อบัญชี', value: guessRepo(), autocomplete: 'off', spellcheck: 'false' });
+    var tokIn = h('input', { type: 'password', placeholder: 'github_pat_', autocomplete: 'off', spellcheck: 'false' });
+    var pwIn = h('input', { type: 'password', placeholder: 'ตั้งรหัสผ่านล็อกเครื่องนี้', autocomplete: 'new-password' });
     var box = errBox(), go = btn('เชื่อมต่อ', 'key', 'primary', onGo, 'wide');
     async function onGo() {
       showErr(box, '');
@@ -1063,16 +1063,16 @@
     gateCard([
       field('GitHub repo ของเว็บนี้', repoIn),
       field('Token ของ GitHub', tokIn, ''),
-      field('รหัสผ่านล็อกเครื่องนี้ (ไม่บังคับ)', pwIn, ''),
+      field('รหัสผ่านล็อกเครื่องนี้ ', pwIn, ''),
       box, go,
       h('button', { class: 'lnk', type: 'button', onclick: function () { enterApp(true); } }, 'ดูหลังบ้านตัวอย่างนะจ๊ะ (แก้แล้วไม่ขึ้นหน้าเว็ป)'),
-      h('details', { class: 'how' }, h('summary', null, 'วิธีสร้าง Token (ทำครั้งเดียว)'),
+      h('details', { class: 'how' }, h('summary', null, ''),
         h('ol', null,
-          h('li', null, 'เข้า GitHub แล้วไปที่ Settings > Developer settings > Personal access tokens > Fine-grained tokens'),
-          h('li', null, 'กด Generate new token ตั้งชื่ออะไรก็ได้ เลือกวันหมดอายุให้นานที่สุด'),
-          h('li', null, 'Repository access เลือก Only select repositories แล้วเลือก repo ของเว็บนี้'),
-          h('li', null, 'Permissions > Repository permissions > Contents เลือก Read and write'),
-          h('li', null, 'กด Generate token แล้วคัดลอกข้อความที่ขึ้นต้นด้วย github_pat_ มาวางด้านบน')))
+          h('li', null, ''),
+          h('li', null, ''),
+          h('li', null, ''),
+          h('li', null, ''),
+          h('li', null, '')))
     ]);
   }
   function showUnlock(rec) {
