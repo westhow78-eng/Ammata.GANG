@@ -56,102 +56,11 @@
   ],
   "members": [
     {
-      "id": "demo-f1",
-      "name": "Nova Ammata",
+      "id": "mmxw1b3f2e1u8",
+      "name": "𝗝𝗮𝗰𝗸𝗶𝗲.𝗚𝗔𝗡𝗚",
       "role": "founder",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-f2",
-      "name": "Kuro Ammata",
-      "role": "founder",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-l1",
-      "name": "Rin Ammata",
-      "role": "leader",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-l2",
-      "name": "Sora Ammata",
-      "role": "leader",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-l3",
-      "name": "Haru Ammata",
-      "role": "leader",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-m1",
-      "name": "Aoi Ammata",
-      "role": "member",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-m2",
-      "name": "Ken Ammata",
-      "role": "member",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-m3",
-      "name": "Yuki Ammata",
-      "role": "member",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-m4",
-      "name": "Zero Ammata",
-      "role": "member",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-m5",
-      "name": "Mika Ammata",
-      "role": "member",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-m6",
-      "name": "Ryu Ammata",
-      "role": "member",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-m7",
-      "name": "Nami Ammata",
-      "role": "member",
-      "avatar": "",
-      "instagram": ""
-    },
-    {
-      "id": "demo-m8",
-      "name": "Taka Ammata",
-      "role": "member",
-      "avatar": "",
-      "instagram": "instagram"
-    },
-    {
-      "id": "demo-m9",
-      "name": "Echo Ammata",
-      "role": "member",
-      "avatar": "",
-      "instagram": "instagram"
+      "avatar": "assets/avatars/mmxw1b3f2e1u8-mxw1gsts.jpg",
+      "instagram": "memoria._7"
     }
   ]
 }
