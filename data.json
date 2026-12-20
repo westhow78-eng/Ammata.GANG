@@ -3,7 +3,7 @@
   "site": {
     "name": "Ammata.GANG",
     "tagline": "MEMBER LASTNAME ALL AMMATA",
-    "topRight": "V.2026.1",
+    "topRight": "Ammata",
     "enterTitle": "MEMBER ENTER",
     "enterSub": "CLICK CHECK MEMBER",
     "searchPlaceholder": "SEARCH MEMBER",
@@ -11,8 +11,8 @@
     "splash": true,
     "snow": "medium",
     "bannerDim": 55,
-    "url": "",
-    "videoOnMobile": true
+    "videoOnMobile": true,
+    "url": ""
   },
   "banner": "",
   "bannerType": "",
